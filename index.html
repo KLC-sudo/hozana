@@ -66,20 +66,23 @@
     <!-- Quiet Centered Editorial Header -->
     <header class="sticky top-0 z-30 bg-linen border-b border-hairline">
       <div class="max-w-6xl mx-auto px-6 h-24 md:h-28 flex items-center gap-6 relative">
-        <!-- Desktop nav - hidden on mobile, left on desktop -->
+        <!-- Desktop nav - hidden on mobile -->
         <nav aria-label="Primary" class="hidden md:flex items-center gap-8 shrink-0">
           <a href="#collection" class="font-label text-label text-taupe hover:text-espresso transition-colors">Collection</a>
           <a href="#origin" class="font-label text-label text-taupe hover:text-espresso transition-colors">Mubende Hills</a>
           <a href="#wholesale" class="font-label text-label text-taupe hover:text-espresso transition-colors">Wholesale</a>
         </nav>
 
-        <!-- Logo: absolutely centered on mobile, static on desktop -->
-        <a href="#top" class="flex flex-col items-center absolute left-1/2 -translate-x-1/2 md:static md:left-auto md:translate-x-0">
+        <!-- Logo: always exactly centered, regardless of side widths -->
+        <a href="#top" class="flex flex-col items-center absolute left-1/2 -translate-x-1/2">
           <img src="images/logo.png" alt="Hozana Pure Organic Honey" class="h-[84px] sm:h-[98px] w-auto">
         </a>
 
-        <!-- Cart & CTA: pushed right -->
-        <div class="flex items-center gap-4 ml-auto">
+        <!-- Hamburger + Cart + CTA: pushed right -->
+        <div class="flex items-center gap-3 sm:gap-4 ml-auto">
+          <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-hairline bg-paper text-espresso hover:border-espresso transition-colors">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-body" aria-hidden="true">menu</span>
+          </button>
           <button id="cart-toggle-btn" type="button" aria-label="Open basket" class="inline-flex items-center gap-2 px-4 h-10 rounded-full border border-hairline bg-paper text-espresso font-label text-label hover:border-espresso transition-colors">
             <span class="material-symbols-outlined text-body" aria-hidden="true">shopping_bag</span>
             <span id="cart-count-badge" class="font-mono text-mono-sm tabular-nums">0</span>
@@ -87,6 +90,13 @@
           <a href="#wholesale" class="hidden sm:inline-flex items-center justify-center px-5 h-10 rounded-full bg-sage text-on-sage font-label text-label hover:opacity-90 transition-opacity">Bulk Inquiry</a>
         </div>
       </div>
+
+      <!-- Mobile menu panel -->
+      <nav id="mobile-menu" aria-label="Mobile" class="hidden md:hidden flex-col gap-4 px-6 py-5 border-t border-hairline bg-linen">
+        <a href="#collection" class="font-label text-label text-taupe hover:text-espresso transition-colors">Collection</a>
+        <a href="#origin" class="font-label text-label text-taupe hover:text-espresso transition-colors">Mubende Hills</a>
+        <a href="#wholesale" class="font-label text-label text-taupe hover:text-espresso transition-colors">Wholesale</a>
+      </nav>
     </header>
 
     <main id="top" class="flex-1">
@@ -468,6 +478,27 @@
         e.preventDefault();
         document.getElementById('quote-confirmation').classList.remove('hidden');
       });
+
+      var mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      var mobileMenuIcon = document.getElementById('mobile-menu-icon');
+
+      function setMobileMenu(open) {
+        mobileMenu.classList.toggle('hidden', !open);
+        mobileMenu.classList.toggle('flex', open);
+        mobileMenuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        mobileMenuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        if (mobileMenuIcon) mobileMenuIcon.textContent = open ? 'close' : 'menu';
+      }
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', function () {
+          setMobileMenu(mobileMenu.classList.contains('hidden'));
+        });
+        mobileMenu.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A') setMobileMenu(false);
+        });
+      }
 
       var slides = document.querySelectorAll('.hero-slide');
       var steps = document.querySelectorAll('.honeycomb-step');
