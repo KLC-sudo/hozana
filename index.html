@@ -1,0 +1,327 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hozana Pure Organic Honey — Warm Linen Minimal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            linen: '#FAF8F5',
+            paper: '#FFFFFF',
+            stone: '#F2EDE4',
+            espresso: '#292524',
+            taupe: '#57534E',
+            hairline: '#E7E0D6',
+            sage: '#3F6212',
+            'on-sage': '#FFFFFF',
+            amber: '#92400E',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"DM Sans"', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display': ['54px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '600' }],
+            'display-mobile': ['32px', { lineHeight: '38px', fontWeight: '600' }],
+            'h2': ['36px', { lineHeight: '44px', fontWeight: '600' }],
+            'h3': ['20px', { lineHeight: '28px', fontWeight: '600' }],
+            'body': ['15px', { lineHeight: '25px', fontWeight: '400' }],
+            'label': ['13px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '500' }],
+            'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=DM+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-linen text-espresso font-sans antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Quiet Centered Editorial Header -->
+    <header class="sticky top-0 z-30 bg-linen border-b border-hairline">
+      <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between gap-6">
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-8">
+          <a href="#collection" class="font-label text-label text-taupe hover:text-espresso transition-colors">Collection</a>
+          <a href="#origin" class="font-label text-label text-taupe hover:text-espresso transition-colors">Mubende Hills</a>
+          <a href="#wholesale" class="font-label text-label text-taupe hover:text-espresso transition-colors">Wholesale</a>
+        </nav>
+
+        <a href="#top" class="flex flex-col items-center">
+          <span class="font-serif text-h2 text-espresso leading-none">Hozana</span>
+          <span class="font-mono text-mono-sm text-taupe tracking-widest uppercase mt-1">Pure Organic Honey</span>
+        </a>
+
+        <div class="flex items-center gap-4">
+          <button id="cart-toggle-btn" type="button" aria-label="Open basket" class="inline-flex items-center gap-2 px-4 h-10 rounded-full border border-hairline bg-paper text-espresso font-label text-label hover:border-espresso transition-colors">
+            <span class="material-symbols-outlined text-body" aria-hidden="true">shopping_bag</span>
+            <span id="cart-count-badge" class="font-mono text-mono-sm tabular-nums">0</span>
+          </button>
+          <a href="#wholesale" class="hidden sm:inline-flex items-center justify-center px-5 h-10 rounded-full bg-sage text-on-sage font-label text-label hover:opacity-90 transition-opacity">Bulk Inquiry</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Centered Apothecary Hero -->
+      <section class="max-w-5xl mx-auto px-6 py-16 lg:py-24 flex flex-col items-center text-center gap-8">
+        <span class="font-mono text-mono-sm text-amber tracking-widest uppercase">Harvested in Mubende • 100% Organic</span>
+
+        <h1 class="font-serif text-display-mobile lg:text-display text-espresso max-w-3xl text-balance">
+          Calming hills, pure raw honey, straight from the hive.
+        </h1>
+
+        <p class="font-body text-body text-taupe max-w-xl text-pretty">
+          Cold-extracted and unfiltered in small highland batches. Thoughtfully jarred for your morning table and supplied in bulk for kitchens and grocers.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a href="#collection" class="inline-flex items-center justify-center px-7 h-11 rounded-full bg-espresso text-linen font-label text-label hover:opacity-90 transition-opacity">Explore Collection</a>
+          <a href="#wholesale" class="inline-flex items-center justify-center px-7 h-11 rounded-full border border-hairline bg-paper text-espresso font-label text-label hover:border-espresso transition-colors">Wholesale &amp; Bulk</a>
+        </div>
+
+        <div class="w-full max-w-3xl pt-6">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA7U9yJHwwoZa4jMd8LPRldKGm07kxfPLv381dIzS7CyMEeGPmOKnTU4ECTVigE1eBnA4PgJhjmOcu2JUeZPvwfGvBPZul87DNm6R2eRBH_FEB1T7x4a-dWQna13UY1j-xYda30v_U3hqUYU1DYniElaxdObu869UxdPnLPG3q75dirxg_6x0gsNxe3jzfTWYYzXVxuOmQHzzAUeXgxlCkw2lr78Qhu6neUmygGGpp31CZOzA1YeogtPw" alt="Hozana Pure Organic Honey jar in warm morning light" class="w-full aspect-[16/10] object-cover rounded-2xl border border-hairline">
+        </div>
+      </section>
+
+      <!-- Spacious Two-Column Apothecary Collection -->
+      <section id="collection" class="max-w-5xl mx-auto px-6 py-16 border-t border-hairline">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <span class="font-mono text-mono-sm text-taupe uppercase tracking-widest">The Harvest</span>
+            <h2 class="font-serif text-h2 text-espresso mt-1">Small-Batch &amp; Bulk</h2>
+          </div>
+
+          <div role="tablist" aria-label="Collection filter" class="flex flex-wrap gap-2">
+            <button type="button" role="tab" aria-selected="true" data-filter="all" class="filter-tab px-4 h-9 rounded-full bg-espresso text-linen font-label text-label transition-colors">All</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="jars" class="filter-tab px-4 h-9 rounded-full bg-stone text-espresso font-label text-label hover:bg-hairline transition-colors">Single Jars</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="gifts" class="filter-tab px-4 h-9 rounded-full bg-stone text-espresso font-label text-label hover:bg-hairline transition-colors">Gift Boxes</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="bulk" class="filter-tab px-4 h-9 rounded-full bg-stone text-espresso font-label text-label hover:bg-hairline transition-colors">Bulk Supply</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+          <!-- Item 1 -->
+          <article data-category="jars" class="product-card flex flex-col justify-between gap-5">
+            <div class="flex flex-col gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAKzG3hs74XJbL7J3Vzd11i_7vqUR9a2TIdSZEMJNtn2DRG2EzakYnDOLYKvaaDwTV821sVl5OVPl_ucrxQCSJ_uQplH83XJmJ6NW1fxOdUQMEG1RD-7bcworvHMTFOy_MzWfwaPGWchSBMjMPf9YRM2dYJ6eeJnIrrLQXN56BES8Ggjrtiu6jUQ6mrjpUvLK8YDZPeyZZTdpPEdLhJBtk7UQrAtStW5Cat81iwgMOP2d1QVNxoMKk1xVzl2VpfYQ" alt="Mubende Wildflower Honey 500g" class="w-full aspect-[4/3] object-cover rounded-xl border border-hairline bg-paper">
+              <div class="flex items-baseline justify-between gap-4">
+                <h3 class="font-serif text-h3 text-espresso">Mubende Wildflower</h3>
+                <span class="font-mono text-mono-sm text-amber tabular-nums">UGX 28,000</span>
+              </div>
+              <p class="font-body text-body text-taupe">500g Glass Jar — Floral, silky raw honey from highland blossoms.</p>
+            </div>
+            <button type="button" data-product-name="Mubende Wildflower (500g)" data-product-price="28000" class="add-to-cart-btn self-start px-6 h-10 rounded-full border border-espresso text-espresso font-label text-label hover:bg-espresso hover:text-linen transition-colors">Add to Basket</button>
+          </article>
+
+          <!-- Item 2 -->
+          <article data-category="jars" class="product-card flex flex-col justify-between gap-5">
+            <div class="flex flex-col gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAArV23QX87SvsXKm0SbgU4sj62_ZsP5GsnTxwtDfjTkFHiQ383N9PBRYnTR5JZp0b7HzRCsuHUlwcjawBVGj5cc78BrWXm3Lid9pf39n42dVHSAvbswhFaG83rLARNNydz-_OJOT9BKCFdBPq_Nvw2MyYk4tzGWe6YrcsLkoRZmWqqHqtO3oJReD5IVFBBvANahGwZvR0b2MUhyiU6S7xRT2SfqTHY5vCrZlRwGkkTl7-idq29gDxq" alt="Raw Comb Reserve 400g" class="w-full aspect-[4/3] object-cover rounded-xl border border-hairline bg-paper">
+              <div class="flex items-baseline justify-between gap-4">
+                <h3 class="font-serif text-h3 text-espresso">Raw Comb Reserve</h3>
+                <span class="font-mono text-mono-sm text-amber tabular-nums">UGX 35,000</span>
+              </div>
+              <p class="font-body text-body text-taupe">400g Glass Jar — Pure honey paired with hand-cut beeswax comb.</p>
+            </div>
+            <button type="button" data-product-name="Raw Comb Reserve (400g)" data-product-price="35000" class="add-to-cart-btn self-start px-6 h-10 rounded-full border border-espresso text-espresso font-label text-label hover:bg-espresso hover:text-linen transition-colors">Add to Basket</button>
+          </article>
+
+          <!-- Item 3 -->
+          <article data-category="gifts" class="product-card flex flex-col justify-between gap-5">
+            <div class="flex flex-col gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBgu2z3bonku85Tjp_xPl_9W4b5sFDTOG9Vf6DCXxiTPHMyGEvs5xMnbgl_eNPjQ5gYSum4kfJwRtwv03tHun6a_0pSWVl8dIfy2mzrrcjQwls7wrl-CSHO31_Lsx_V7XUcmsgJsuEfVTEhjqIh6nVzcSdzySKTbreka_TpQRK97nGd86B5IDt-NJIex3gBdj_2t2wnnYralGenNNpEd8_LoUMQ8l_gZ0p4FJjqPijTAeXemDp2rEP7QqQ" alt="Hozana Duo Gift Box" class="w-full aspect-[4/3] object-cover rounded-xl border border-hairline bg-paper">
+              <div class="flex items-baseline justify-between gap-4">
+                <h3 class="font-serif text-h3 text-espresso">Hozana Duo Gift Box</h3>
+                <span class="font-mono text-mono-sm text-amber tabular-nums">UGX 48,000</span>
+              </div>
+              <p class="font-body text-body text-taupe">2 × 250g Jars — Kraft presentation box with wooden honey dipper.</p>
+            </div>
+            <button type="button" data-product-name="Hozana Duo Gift Box" data-product-price="48000" class="add-to-cart-btn self-start px-6 h-10 rounded-full border border-espresso text-espresso font-label text-label hover:bg-espresso hover:text-linen transition-colors">Add to Basket</button>
+          </article>
+
+          <!-- Item 4 -->
+          <article data-category="bulk" class="product-card flex flex-col justify-between gap-5">
+            <div class="flex flex-col gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAm2ZnMr_JqZA5MnEAkdpM6KuxV9ss2UtrmyBkGW0Vv4zRhxH7aCQQ1WNny1Tam3RFfuC7Zdyyy6XbFDHAAartKyAocr2t0wc32MQL9y-xwE4mInL0r8Taa_h-3OFIdyx7AmUqBY16kDvgMiwxoseh61y6ctsTIt1q4ybwSxcLagwf-WHe5i7TBghrd_OQo2r0tVMfqujNRrZ80-Obc5JfbKGO8KHHtpV9IU-1Evn8l8kg-yf2IHUxYKok" alt="Wholesale 5L Pack" class="w-full aspect-[4/3] object-cover rounded-xl border border-hairline bg-paper">
+              <div class="flex items-baseline justify-between gap-4">
+                <h3 class="font-serif text-h3 text-espresso">Wholesale 5L Pack</h3>
+                <span class="font-mono text-mono-sm text-amber tabular-nums">UGX 185,000</span>
+              </div>
+              <p class="font-body text-body text-taupe">5L Food-Grade Container — Reliable bulk supply for kitchens &amp; cafés.</p>
+            </div>
+            <button type="button" data-product-name="Wholesale 5L Pack" data-product-price="185000" class="add-to-cart-btn self-start px-6 h-10 rounded-full border border-espresso text-espresso font-label text-label hover:bg-espresso hover:text-linen transition-colors">Add to Basket</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- Quiet Story Banner -->
+      <section id="origin" class="bg-stone border-y border-hairline py-16 lg:py-20">
+        <div class="max-w-5xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+          <div class="md:col-span-6">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDl1cPq-n3BWDwqoRll7T_rl8gIM9OAT8UIJH1ozkiyM5GsdY3Xovi46qFjnzYPjRsZYWHpZIxOZIrEYYWYQUfePqgAD2nDxDGwRH-h0DZwqu0re2rk6v8Q8CwAJUdJTI9qXZ4miN4A7smSjNrN6L3GkV-67FeXpqAmSkCGBqLRfHpAPro8yt7_JEt1mXFehoThBKYKg9C1GIC5gawbZ0FJW-WbL5WjOR3tRITxnaZy8p9e5Zo9gxUMbA" alt="Mubende highland apiaries" class="w-full aspect-[4/3] object-cover rounded-2xl border border-hairline">
+          </div>
+          <div class="md:col-span-6 flex flex-col gap-5">
+            <span class="font-mono text-mono-sm text-sage uppercase tracking-widest">Purely From the Source</span>
+            <h2 class="font-serif text-h2 text-espresso text-balance">From Mubende&#39;s calming hills to your table</h2>
+            <p class="font-body text-body text-taupe text-pretty">Partnering directly with Mubende beekeepers, we harvest only mature, capped combs. Every batch is cold-filtered without heat or additives, keeping natural pollen and enzymes intact.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quiet Wholesale Form -->
+      <section id="wholesale" class="max-w-3xl mx-auto px-6 py-16 lg:py-20">
+        <div class="text-center flex flex-col items-center gap-3 mb-10">
+          <span class="font-mono text-mono-sm text-taupe uppercase tracking-widest">Trade &amp; Hospitality</span>
+          <h2 class="font-serif text-h2 text-espresso">Wholesale &amp; Bulk Inquiries</h2>
+          <p class="font-body text-body text-taupe max-w-lg text-pretty">Available in retail cases, 5L–20L food-grade pails, and 50L+ export drums.</p>
+        </div>
+
+        <form id="wholesale-form" class="bg-paper border border-hairline rounded-2xl p-8 flex flex-col gap-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label text-espresso">Business or Full Name</span>
+              <input type="text" required placeholder="Kampala Fresh Mart" class="w-full px-4 py-2.5 rounded-lg border border-hairline bg-linen text-espresso font-body text-body focus:border-espresso focus:ring-0 focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label text-espresso">Email Address</span>
+              <input type="email" required placeholder="orders@business.com" class="w-full px-4 py-2.5 rounded-lg border border-hairline bg-linen text-espresso font-body text-body focus:border-espresso focus:ring-0 focus:outline-none">
+            </label>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label text-espresso">Phone / WhatsApp</span>
+              <input type="tel" required placeholder="+256 700 000 000" class="w-full px-4 py-2.5 rounded-lg border border-hairline bg-linen text-espresso font-body text-body focus:border-espresso focus:ring-0 focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label text-espresso">Pack Size</span>
+              <select class="w-full px-4 py-2.5 rounded-lg border border-hairline bg-linen text-espresso font-body text-body focus:border-espresso focus:ring-0 focus:outline-none">
+                <option>Retail Cases (12 × 500g)</option>
+                <option>5L Jerrycans</option>
+                <option>20L Commercial Pails</option>
+                <option>50L+ Export Drums</option>
+              </select>
+            </label>
+          </div>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label text-espresso">Notes &amp; Delivery Town</span>
+            <textarea rows="3" placeholder="Estimated quantity and destination..." class="w-full px-4 py-2.5 rounded-lg border border-hairline bg-linen text-espresso font-body text-body focus:border-espresso focus:ring-0 focus:outline-none"></textarea>
+          </label>
+          <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+            <button type="submit" class="px-7 h-11 rounded-full bg-sage text-on-sage font-label text-label hover:opacity-90 transition-opacity">Send Wholesale Request</button>
+            <span id="quote-confirmation" role="status" class="hidden font-label text-label text-sage">Thank you — our Mubende team will reply within 24 hours.</span>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="border-t border-hairline py-10">
+      <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-mono-sm text-taupe">
+        <span>Hozana Pure Organic Honey • Mubende, Uganda</span>
+        <span>hello@hozanahoney.ug • +256 700 412 890</span>
+      </div>
+    </footer>
+
+    <!-- Basket Drawer -->
+    <aside id="cart-drawer" aria-label="Order basket" class="hidden fixed inset-0 z-40 flex justify-end bg-espresso/30">
+      <div class="w-full max-w-md bg-linen h-full flex flex-col justify-between p-6 border-l border-hairline">
+        <div class="flex flex-col gap-6 overflow-y-auto">
+          <div class="flex items-center justify-between border-b border-hairline pb-4">
+            <h2 class="font-serif text-h3 text-espresso">Your Basket</h2>
+            <button id="cart-close-btn" type="button" aria-label="Close basket" class="px-4 h-9 rounded-full border border-hairline bg-paper font-label text-label text-espresso hover:border-espresso">Close</button>
+          </div>
+          <ul id="cart-items-list" class="flex flex-col gap-3">
+            <li class="font-body text-body text-taupe">Your basket is empty.</li>
+          </ul>
+        </div>
+        <div class="border-t border-hairline pt-4 flex flex-col gap-4">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label text-taupe">Estimated Total</span>
+            <span id="cart-total" class="font-mono text-mono-sm text-espresso tabular-nums">UGX 0</span>
+          </div>
+          <a href="#wholesale" id="cart-checkout-btn" class="w-full h-11 rounded-full bg-espresso text-linen font-label text-label flex items-center justify-center hover:opacity-90">Proceed to Request</a>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+  <script>
+    (function () {
+      var cart = [];
+      var countBadge = document.getElementById('cart-count-badge');
+      var cartDrawer = document.getElementById('cart-drawer');
+      var cartItemsList = document.getElementById('cart-items-list');
+      var cartTotalEl = document.getElementById('cart-total');
+
+      function renderCart() {
+        var totalQty = cart.reduce(function (s, i) { return s + i.qty; }, 0);
+        var totalAmt = cart.reduce(function (s, i) { return s + i.price * i.qty; }, 0);
+        countBadge.textContent = String(totalQty);
+        cartTotalEl.textContent = 'UGX ' + totalAmt.toLocaleString('en-US');
+        if (!cart.length) {
+          cartItemsList.innerHTML = '<li class="font-body text-body text-taupe">Your basket is empty.</li>';
+          return;
+        }
+        cartItemsList.innerHTML = cart.map(function (item, idx) {
+          return '<li class="flex items-center justify-between p-3 rounded-lg border border-hairline bg-paper">' +
+            '<div><div class="font-label text-label text-espresso">' + item.name + '</div>' +
+            '<div class="font-mono text-mono-sm text-taupe tabular-nums">Qty ' + item.qty + ' &times; UGX ' + item.price.toLocaleString('en-US') + '</div></div>' +
+            '<button type="button" data-remove-idx="' + idx + '" class="px-3 py-1 rounded-full border border-hairline font-label text-label text-espresso hover:border-espresso">Remove</button></li>';
+        }).join('');
+      }
+
+      document.querySelectorAll('.add-to-cart-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var name = btn.getAttribute('data-product-name');
+          var price = Number(btn.getAttribute('data-product-price'));
+          var existing = cart.find(function (i) { return i.name === name; });
+          if (existing) existing.qty += 1; else cart.push({ name: name, price: price, qty: 1 });
+          renderCart();
+          cartDrawer.classList.remove('hidden');
+        });
+      });
+
+      cartItemsList.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-remove-idx]');
+        if (!btn) return;
+        cart.splice(Number(btn.getAttribute('data-remove-idx')), 1);
+        renderCart();
+      });
+
+      document.getElementById('cart-toggle-btn').addEventListener('click', function () { cartDrawer.classList.remove('hidden'); });
+      document.getElementById('cart-close-btn').addEventListener('click', function () { cartDrawer.classList.add('hidden'); });
+      document.getElementById('cart-checkout-btn').addEventListener('click', function () { cartDrawer.classList.add('hidden'); });
+
+      document.querySelectorAll('.filter-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var f = tab.getAttribute('data-filter');
+          document.querySelectorAll('.filter-tab').forEach(function (t) {
+            var active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.className = active
+              ? 'filter-tab px-4 h-9 rounded-full bg-espresso text-linen font-label text-label transition-colors'
+              : 'filter-tab px-4 h-9 rounded-full bg-stone text-espresso font-label text-label hover:bg-hairline transition-colors';
+          });
+          document.querySelectorAll('.product-card').forEach(function (c) {
+            c.classList.toggle('hidden', !(f === 'all' || c.getAttribute('data-category') === f));
+          });
+        });
+      });
+
+      document.getElementById('wholesale-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        document.getElementById('quote-confirmation').classList.remove('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>
