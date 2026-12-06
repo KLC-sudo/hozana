@@ -65,18 +65,21 @@
 
     <!-- Quiet Centered Editorial Header -->
     <header class="sticky top-0 z-30 bg-linen border-b border-hairline">
-      <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between gap-6">
-        <nav aria-label="Primary" class="hidden md:flex items-center gap-8">
+      <div class="max-w-6xl mx-auto px-6 h-24 md:h-28 flex items-center gap-6 relative">
+        <!-- Desktop nav - hidden on mobile, left on desktop -->
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-8 shrink-0">
           <a href="#collection" class="font-label text-label text-taupe hover:text-espresso transition-colors">Collection</a>
           <a href="#origin" class="font-label text-label text-taupe hover:text-espresso transition-colors">Mubende Hills</a>
           <a href="#wholesale" class="font-label text-label text-taupe hover:text-espresso transition-colors">Wholesale</a>
         </nav>
 
-        <a href="#top" class="flex flex-col items-center">
-          <img src="images/logo.png" alt="Hozana Pure Organic Honey" class="h-12 sm:h-14 w-auto">
+        <!-- Logo: absolutely centered on mobile, static on desktop -->
+        <a href="#top" class="flex flex-col items-center absolute left-1/2 -translate-x-1/2 md:static md:left-auto md:translate-x-0">
+          <img src="images/logo.png" alt="Hozana Pure Organic Honey" class="h-[84px] sm:h-[98px] w-auto">
         </a>
 
-        <div class="flex items-center gap-4">
+        <!-- Cart & CTA: pushed right -->
+        <div class="flex items-center gap-4 ml-auto">
           <button id="cart-toggle-btn" type="button" aria-label="Open basket" class="inline-flex items-center gap-2 px-4 h-10 rounded-full border border-hairline bg-paper text-espresso font-label text-label hover:border-espresso transition-colors">
             <span class="material-symbols-outlined text-body" aria-hidden="true">shopping_bag</span>
             <span id="cart-count-badge" class="font-mono text-mono-sm tabular-nums">0</span>
